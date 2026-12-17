@@ -10,14 +10,13 @@
   <link rel="canonical" href="https://wayjinn-wayjonn.github.io/profile/">
   <link rel="icon" href="assets/zw.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
 </head>
 <body>
   <main id="top">
     <header class="profile">
       <div class="intro">
         <h1>Zhen Wei <span lang="zh-Hans">魏振</span></h1>
-        <nav aria-label="Contact and language">
+        <nav aria-label="Contact">
           <a href="mailto:weiz23@mails.tsinghua.edu.cn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
             weiz23@mails.tsinghua.edu.cn
@@ -26,17 +25,11 @@
             <svg class="github" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.18c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.73.09-.71.09-.71 1.17.09 1.78 1.2 1.78 1.2 1.04 1.8 2.73 1.28 3.4.98.1-.76.4-1.27.73-1.56-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.52-1.48.12-3.07 0 0 .97-.31 3.19 1.19a11.1 11.1 0 0 1 5.8 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.77.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16l-.01 3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
             GitHub
           </a>
-          <button id="language" type="button" hidden lang="zh-Hans">中文</button>
         </nav>
-        <div class="bio" data-lang="en">
+        <div class="bio">
           <p>Hi, I’m Zhen, a senior undergraduate at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>.</p>
           <p>I’m interested in <strong>embodied AI</strong>, especially how robots learn by interacting with the physical world and apply their skills to new tasks.</p>
           <p>I also build pipelines that generate <strong>synthetic training data</strong> for large language models.</p>
-        </div>
-        <div class="bio" data-lang="zh" lang="zh-Hans" hidden>
-          <p>你好，我是魏振，<a href="https://www.tsinghua.edu.cn/">清华大学</a>大四学生。</p>
-          <p>我对<strong>具身智能</strong>感兴趣，尤其关注机器人如何在与真实环境的交互中学习，并将学到的技能用于新任务。</p>
-          <p>我也做大语言模型数据工程，主要研究如何自动生成<strong>合成训练数据</strong>。</p>
         </div>
       </div>
       <div class="portrait"><img src="assets/zhen-wei.jpg" width="1440" height="1080" alt="Zhen Wei 魏振"></div>
@@ -45,24 +38,22 @@
     <section id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v5a1 1 0 0 0 1 1h4l11 4V4L8 8H4a1 1 0 0 0-1 1ZM8 8v7m-3 0 1.5 5.5h3L8 15m13-6a4 4 0 0 1 0 5"/></svg>
-        <span data-lang="en">News</span><span data-lang="zh" hidden>近况</span>
+        News
       </h2>
       <ol class="updates">
         <li>
           <time datetime="2026-11">2026.11</time>
           <div>
-            <p data-lang="en"><strong>Sefa-R</strong>, my robot value model, scored <strong>47.77</strong> overall on <a href="https://robovalue-benchmark.github.io/">RoboValue</a>. That score would rank <strong>third</strong>, just 0.56 points behind <span class="model">GPT-6.1 Sol</span> (48.33) and ahead of Gemini 4 Argon, Claude Opus 5.5, and Qwen4-Max. I’m still refining Sefa-R and haven’t released it yet.</p>
-            <p data-lang="zh" hidden>我开发的机器人价值模型 <strong>Sefa-R</strong> 在 <a href="https://robovalue-benchmark.github.io/">RoboValue</a> 上取得了 <strong>47.77</strong> 的综合得分。与公开榜单对比，这个分数可排<strong>第三</strong>，距 GPT-6.1 Sol（48.33）仅差 0.56 分，高于 Gemini 4 Argon、Claude Opus 5.5 和 Qwen4-Max。模型仍在迭代，尚未公开发布。</p>
+            <p><strong>Sefa-R</strong>, my robot value model, scored <strong>47.77</strong> overall on <a href="https://robovalue-benchmark.github.io/">RoboValue</a>. That score would rank <strong>third</strong>, just 0.56 points behind <span class="model">GPT-6.1 Sol</span> (48.33) and ahead of Gemini 4 Argon, Claude Opus 5.5, and Qwen4-Max. I’m still refining Sefa-R and haven’t released it yet.</p>
             <a class="leaderboard" href="https://robovalue-benchmark.github.io/leaderboard/" target="_blank" rel="noopener noreferrer">
-              <span data-lang="en">RoboValue Leaderboard</span><span data-lang="zh" hidden>查看 RoboValue 排行榜</span>
+              RoboValue Leaderboard
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
             </a>
           </div>
         </li>
         <li>
           <time datetime="2025-10">2025.10</time>
-          <p data-lang="en">I received China’s <strong>National Scholarship</strong> for undergraduate students.</p>
-          <p data-lang="zh" hidden>我获得了本科生<strong>国家奖学金</strong>。</p>
+          <p>I received China’s <strong>National Scholarship</strong> for undergraduate students.</p>
         </li>
       </ol>
     </section>
@@ -70,55 +61,54 @@
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 11q10 5 20 0M12 12.5V15"/></svg>
-        <span data-lang="en">Experience</span><span data-lang="zh" hidden>经历</span>
+        Experience
       </h2>
       <ol class="positions">
         <li>
           <div class="mark morrow"><img src="assets/morrow-lab.png" width="1893" height="271" alt=""></div>
           <div class="position">
             <h3>Morrow Lab</h3>
-            <p data-lang="en">Research Intern</p><p data-lang="zh" hidden>科研实习生</p>
+            <p>Research Intern</p>
           </div>
-          <div class="period"><time datetime="2026-12">2026.12</time> – <span data-lang="en">Present</span><span data-lang="zh" hidden>至今</span></div>
+          <div class="period"><time datetime="2026-12">2026.12</time> – Present</div>
         </li>
         <li>
           <div class="mark latent"><img src="assets/latentverse.jpg" width="356" height="294" alt=""></div>
           <div class="position">
             <h3>LatentVerse</h3>
-            <p data-lang="en">Intern</p><p data-lang="zh" hidden>实习生</p>
+            <p>Intern</p>
           </div>
           <div class="period"><time datetime="2026-06">2026.06</time> – <time datetime="2026-12">2026.12</time></div>
         </li>
         <li>
           <div class="mark cornell"><img src="assets/cornell.svg" width="263" height="263" alt=""></div>
           <div class="position">
-            <h3><a href="https://www.cornell.edu/"><span data-lang="en">Cornell University</span><span data-lang="zh" hidden>康奈尔大学</span></a></h3>
-            <p data-lang="en">Exchange Student</p><p data-lang="zh" hidden>交换生</p>
+            <h3><a href="https://www.cornell.edu/">Cornell University</a></h3>
+            <p>Exchange Student</p>
           </div>
           <div class="period"><time datetime="2026-01">2026.01</time> – <time datetime="2026-05">2026.05</time></div>
         </li>
         <li>
           <div class="mark autolab"><img src="assets/autolab.jpg" width="358" height="358" alt=""></div>
           <div class="position">
-            <h3><a href="https://westlake-autolab.github.io/"><span data-lang="en">Westlake Autolab</span><span data-lang="zh" hidden>西湖大学 Autolab</span></a></h3>
-            <p data-lang="en">Research Intern</p>
-            <p data-lang="zh" hidden>科研实习生</p>
+            <h3><a href="https://westlake-autolab.github.io/">Westlake Autolab</a></h3>
+            <p>Research Intern</p>
           </div>
           <div class="period"><time datetime="2025-06">2025.06</time> – <time datetime="2026-01">2026.01</time></div>
         </li>
         <li>
           <div class="mark tsinghua"><img src="assets/tsinghua.png" width="300" height="300" alt=""></div>
           <div class="position">
-            <h3><a href="https://www.tsinghua.edu.cn/en/"><span data-lang="en">Tsinghua University</span><span data-lang="zh" hidden>清华大学</span></a></h3>
-            <p data-lang="en">Undergraduate Student</p><p data-lang="zh" hidden>本科生</p>
+            <h3><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></h3>
+            <p>Undergraduate Student</p>
           </div>
-          <div class="period"><time datetime="2023-08">2023.08</time> – <span data-lang="en">Present</span><span data-lang="zh" hidden>至今</span></div>
+          <div class="period"><time datetime="2023-08">2023.08</time> – Present</div>
         </li>
       </ol>
     </section>
     <footer>
-      <span data-lang="en">Updated December 2026</span><span data-lang="zh" hidden>更新于 2026 年 12 月</span>
-      <a href="#top"><span data-lang="en">Back to top</span><span data-lang="zh" hidden>回到顶部</span> ↑</a>
+      Updated December 2026
+      <a href="#top">Back to top ↑</a>
     </footer>
   </main>
 </body>

@@ -1,8 +1,8 @@
 # Zhen Wei · 魏振
 
-A bilingual academic homepage for [Zhen Wei](https://wayjinn-wayjonn.github.io/profile/). The English page is the default. [View the Chinese version](https://wayjinn-wayjonn.github.io/profile/?lang=zh).
+Academic homepage for [Zhen Wei](https://wayjinn-wayjonn.github.io/profile/).
 
-The site uses plain HTML, CSS, and JavaScript. Open `index.html` locally or serve the root of the default branch through GitHub Pages. No build step, analytics, or external font services are required.
+The site uses HTML and CSS. Open `index.html` locally or serve the root of the gh-pages branch through GitHub Pages. No build step, analytics, or external font services are required.
 
 ## Content and assets
 
