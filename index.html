@@ -42,6 +42,10 @@
       </h2>
       <ol class="updates">
         <li>
+          <time datetime="2026-12">2026.12</time>
+          <p>LatentVerse released <a href="#versal">Versal</a>, a robot manipulation model I helped build as a <strong>core contributor</strong>.</p>
+        </li>
+        <li>
           <time datetime="2026-11">2026.11</time>
           <div>
             <p><strong>Sefa-R</strong>, my robot value model, scored <strong>47.77</strong> overall on <a href="https://robovalue-benchmark.github.io/">RoboValue</a>. That score would rank <strong>third</strong>, just 0.56 points behind <span class="model">GPT-6.1 Sol</span> (48.33) and ahead of Gemini 4 Argon, Claude Opus 5.5, and Qwen4-Max. I’m still refining Sefa-R and haven’t released it yet.</p>
@@ -56,6 +60,38 @@
           <p>I received China’s <strong>National Scholarship</strong> for undergraduate students.</p>
         </li>
       </ol>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5a1 1 0 0 1 1-1h5l3 3h8a1 1 0 0 1 1 1v3M3 19l3-8h17l-3 8a1.5 1.5 0 0 1-1.5 1H4a1 1 0 0 1-1-1Z"/></svg>
+        Projects
+      </h2>
+      <article id="versal" class="project" aria-labelledby="versal-title">
+        <div>
+          <h3 id="versal-title">Versal: Generalizable, <span class="model">Language-Steerable</span> Control Across Every Robot</h3>
+          <p class="credit">LatentVerse Team · <strong>Zhen Wei</strong> (<a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=17">Core Contributor</a>)</p>
+          <p>We trained Versal on 21,446 hours of public robot demonstrations. Without fine-tuning, it can control unfamiliar robots and follow instructions about which arm to use or where to grasp a cup.</p>
+          <ul class="resources" aria-label="Versal resources">
+            <li><a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf">Technical Report</a></li>
+            <li><a href="https://latentversetech.com/blog/versal.html">Blog</a></li>
+            <li><a href="https://github.com/LatentVerseTech/Versal">GitHub</a></li>
+            <li><a href="https://huggingface.co/LatentVerseTech">Hugging Face</a></li>
+            <li><a href="https://versal.latentversetech.com">Versal API</a></li>
+            <li><a href="https://github.com/LatentVerseTech/VersalScope">VersalScope</a></li>
+          </ul>
+        </div>
+        <a class="grasp-demo" href="https://latentversetech.com/blog/versal.html#lang-2a" aria-label="Watch Versal grasp the same cup by its handle or its body">
+          <figure>
+            <img src="assets/versal-cup-handle.webp" width="1920" height="1080" loading="lazy" alt="Robot gripper holding the cup by its handle">
+            <figcaption>By the handle</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/versal-cup-body.webp" width="1920" height="1080" loading="lazy" alt="Robot gripper grasping the body of the same cup near the rim">
+            <figcaption>By the body</figcaption>
+          </figure>
+        </a>
+      </article>
     </section>
 
     <section id="experience" aria-labelledby="experience-heading">
@@ -76,7 +112,7 @@
           <div class="mark latent"><img src="assets/latentverse.jpg" width="356" height="294" alt=""></div>
           <div class="position">
             <h3>LatentVerse</h3>
-            <p>Intern</p>
+            <p>Intern · <a href="#versal">Versal</a></p>
           </div>
           <div class="period"><time datetime="2026-06">2026.06</time> – <time datetime="2026-12">2026.12</time></div>
         </li>
