@@ -43,7 +43,7 @@
       <ol class="updates">
         <li>
           <time datetime="2026-12">2026.12</time>
-          <p>LatentVerse released <a href="#versal">Versal</a>, a robot manipulation model I helped build as a <strong>core contributor</strong>.</p>
+          <p>LatentVerse released <a href="#versal">Versal</a>, a generalist robot manipulation model I helped build as a <strong>core contributor</strong>.</p>
         </li>
         <li>
           <time datetime="2026-11">2026.11</time>
@@ -68,10 +68,12 @@
         Projects
       </h2>
       <article id="versal" class="project" aria-labelledby="versal-title">
-        <div>
+        <header class="project-head">
           <h3 id="versal-title">Versal: Generalizable, <span class="model">Language-Steerable</span> Control Across Every Robot</h3>
-          <p class="credit">LatentVerse Team · <strong>Zhen Wei</strong> (<a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=17">Core Contributor</a>)</p>
-          <p>We trained Versal on 21,446 hours of public robot demonstrations. Without fine-tuning, it can control unfamiliar robots and follow instructions about which arm to use or where to grasp a cup.</p>
+          <p class="project-venue">LatentVerse Technical Report · Dec 2026</p>
+          <p class="authors">
+            Jianke&nbsp;Zhang<sup>*</sup>, Gu&nbsp;Zhang<sup>*</sup>, Ye&nbsp;Wang<sup>*</sup>, Jinlong&nbsp;Wu<sup>*</sup>, <strong>Zhen&nbsp;Wei</strong>, Xiangbin&nbsp;Wei, Boyan&nbsp;Xing, Pengzhen&nbsp;Ma, Yongkun&nbsp;Yang, Yuzheng&nbsp;Chen<sup>†</sup>, Zixuan&nbsp;Hu<sup>†</sup>, Yucheng&nbsp;Hu<sup>†</sup>, <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=17">et&nbsp;al.</a>
+          </p>
           <ul class="resources" aria-label="Versal resources">
             <li><a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf">Technical Report</a></li>
             <li><a href="https://latentversetech.com/blog/versal.html">Blog</a></li>
@@ -80,17 +82,20 @@
             <li><a href="https://versal.latentversetech.com">Versal API</a></li>
             <li><a href="https://github.com/LatentVerseTech/VersalScope">VersalScope</a></li>
           </ul>
-        </div>
-        <a class="grasp-demo" href="https://latentversetech.com/blog/versal.html#lang-2a" aria-label="Watch Versal grasp the same cup by its handle or its body">
-          <figure>
-            <img src="assets/versal-cup-handle.webp" width="1920" height="1080" loading="lazy" alt="Robot gripper holding the cup by its handle">
-            <figcaption>By the handle</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/versal-cup-body.webp" width="1920" height="1080" loading="lazy" alt="Robot gripper grasping the body of the same cup near the rim">
-            <figcaption>By the body</figcaption>
-          </figure>
-        </a>
+        </header>
+        <figure class="project-figure">
+          <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf" aria-label="View Versal Technical Report">
+            <img src="assets/versal-teaser.webp" width="1768" height="865" loading="lazy" alt="Versal architecture overview showing 21,000+ hours of cross-embodiment data, asynchronous LLM agent harness, zero-shot cross-embodiment deployment, few-demonstration adaptation, and automated DAgger self-improvement.">
+          </a>
+        </figure>
+        <p class="project-summary">
+          A generalist manipulation model pre-trained on <strong>21,000+ hours</strong> of cleaned public robot data for zero-shot, language-steerable control across embodiments. Versal combines a <strong>hierarchical atomic annotation pipeline</strong>, a <strong>unified dual-camera fingertip TCP action space</strong>, and an <strong>asynchronous VLM agent (Astra)</strong> for long-horizon planning and automated DAgger self-improvement.
+        </p>
+        <ul class="project-highlights">
+          <li><strong>Zero-shot cross-embodiment &amp; steering:</strong> Ranks 1st in real-world zero-shot control (<strong>92.7%</strong> on YAM; <strong>52.5%</strong> on unseen Tianji &amp; LimX), wins <strong>16/18</strong> metrics on <strong>VersalScope</strong> (1,800 trials, 3 robots) without post-training against fine-tuned baselines, and achieves <strong>93.3%</strong> on paired fine-grained steering.</li>
+          <li><strong>Data-efficient precision adaptation:</strong> Lifts mean success across 4 precision tasks from <strong>38.8% to 91.3%</strong> using 10 demos + 40 DAgger corrections (&lt;15 min active data per task).</li>
+          <li><strong>Agentic dual-system collaboration:</strong> Pairing Versal with GPT-6.3-Astra raises RoboDojo episode success by <strong>+4.8 pp</strong> with a <strong>1.40×</strong> speedup and <strong>37%</strong> fewer VLM calls.</li>
+        </ul>
       </article>
     </section>
 
