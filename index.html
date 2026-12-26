@@ -67,36 +67,33 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5a1 1 0 0 1 1-1h5l3 3h8a1 1 0 0 1 1 1v3M3 19l3-8h17l-3 8a1.5 1.5 0 0 1-1.5 1H4a1 1 0 0 1-1-1Z"/></svg>
         Projects
       </h2>
-      <article id="versal" class="project" aria-labelledby="versal-title">
-        <header class="project-head">
-          <h3 id="versal-title">Versal: Generalizable, <span class="model">Language-Steerable</span> Control Across Every Robot</h3>
-          <p class="project-venue">LatentVerse Technical Report · Dec 2026</p>
-          <p class="authors">
-            Jianke&nbsp;Zhang<sup>*</sup>, Gu&nbsp;Zhang<sup>*</sup>, Ye&nbsp;Wang<sup>*</sup>, Jinlong&nbsp;Wu<sup>*</sup>, <strong>Zhen&nbsp;Wei</strong>, Xiangbin&nbsp;Wei, Boyan&nbsp;Xing, Pengzhen&nbsp;Ma, Yongkun&nbsp;Yang, Yuzheng&nbsp;Chen<sup>†</sup>, Zixuan&nbsp;Hu<sup>†</sup>, Yucheng&nbsp;Hu<sup>†</sup>, <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=17">et&nbsp;al.</a>
-          </p>
-          <ul class="resources" aria-label="Versal resources">
-            <li><a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf">Technical Report</a></li>
-            <li><a href="https://latentversetech.com/blog/versal.html">Blog</a></li>
-            <li><a href="https://github.com/LatentVerseTech/Versal">GitHub</a></li>
-            <li><a href="https://huggingface.co/LatentVerseTech">Hugging Face</a></li>
-            <li><a href="https://versal.latentversetech.com">Versal API</a></li>
-            <li><a href="https://github.com/LatentVerseTech/VersalScope">VersalScope</a></li>
-          </ul>
-        </header>
-        <figure class="project-figure">
-          <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf" aria-label="View Versal Technical Report">
-            <img src="assets/versal-teaser.webp" width="1768" height="865" loading="lazy" alt="Versal architecture overview showing 21,000+ hours of cross-embodiment data, asynchronous LLM agent harness, zero-shot cross-embodiment deployment, few-demonstration adaptation, and automated DAgger self-improvement.">
-          </a>
-        </figure>
-        <p class="project-summary">
-          A generalist manipulation model pre-trained on <strong>21,000+ hours</strong> of cleaned public robot data for zero-shot, language-steerable control across embodiments. Versal combines a <strong>hierarchical atomic annotation pipeline</strong>, a <strong>unified dual-camera fingertip TCP action space</strong>, and an <strong>asynchronous VLM agent (Astra)</strong> for long-horizon planning and automated DAgger self-improvement.
-        </p>
-        <ul class="project-highlights">
-          <li><strong>Zero-shot cross-embodiment &amp; steering:</strong> Ranks 1st in real-world zero-shot control (<strong>92.7%</strong> on YAM; <strong>52.5%</strong> on unseen Tianji &amp; LimX), wins <strong>16/18</strong> metrics on <strong>VersalScope</strong> (1,800 trials, 3 robots) without post-training against fine-tuned baselines, and achieves <strong>93.3%</strong> on paired fine-grained steering.</li>
-          <li><strong>Data-efficient precision adaptation:</strong> Lifts mean success across 4 precision tasks from <strong>38.8% to 91.3%</strong> using 10 demos + 40 DAgger corrections (&lt;15 min active data per task).</li>
-          <li><strong>Agentic dual-system collaboration:</strong> Pairing Versal with GPT-6.3-Astra raises RoboDojo episode success by <strong>+4.8 pp</strong> with a <strong>1.40×</strong> speedup and <strong>37%</strong> fewer VLM calls.</li>
-        </ul>
-      </article>
+      <ol class="project-list">
+        <li>
+          <article id="versal" class="project" aria-labelledby="versal-title">
+            <a class="project-thumb" href="assets/versal-teaser.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Versal architecture overview">
+              <img src="assets/versal-teaser.webp" width="1768" height="865" loading="lazy" alt="Versal architecture overview showing 21,000+ hours of cross-embodiment data, asynchronous LLM agent harness, zero-shot cross-embodiment deployment, few-demonstration adaptation, and automated DAgger self-improvement.">
+            </a>
+            <div class="project-body">
+              <h3 id="versal-title">Versal: Generalizable, <span class="model">Language-Steerable</span> Control Across Every Robot</h3>
+              <p class="authors">
+                Jianke&nbsp;Zhang<sup>*</sup>, Gu&nbsp;Zhang<sup>*</sup>, Ye&nbsp;Wang<sup>*</sup>, Jinlong&nbsp;Wu<sup>*</sup>, <strong>Zhen&nbsp;Wei</strong>, Xiangbin&nbsp;Wei, Boyan&nbsp;Xing, Pengzhen&nbsp;Ma, Yongkun&nbsp;Yang, Yuzheng&nbsp;Chen<sup>†</sup>, Zixuan&nbsp;Hu<sup>†</sup>, Yucheng&nbsp;Hu<sup>†</sup>, <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=17">et&nbsp;al.</a>
+              </p>
+              <p class="project-venue">LatentVerse Technical Report · Dec 2026</p>
+              <p class="project-summary">
+                Pre-trained on <strong>21,000+ hours</strong> of public robot data with <strong>hierarchical atomic annotations</strong>, a <strong>unified dual-camera fingertip TCP action space</strong>, and an <strong>asynchronous VLM agent (Astra)</strong>. Ranks 1st zero-shot (<strong>92.7%</strong> YAM; <strong>52.5%</strong> unseen Tianji &amp; LimX) and on <strong>VersalScope</strong> (<strong>16/18</strong> metrics, <strong>93.3%</strong> paired steering), lifts 4 precision tasks to <strong>91.3%</strong> with 10 demos + 40 corrections, and speeds up RoboDojo <strong>1.40×</strong> (<strong>+4.8 pp</strong>, <strong>−37%</strong> VLM calls).
+              </p>
+              <ul class="resources" aria-label="Versal resources">
+                <li><a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf">Technical Report</a></li>
+                <li><a href="https://latentversetech.com/blog/versal.html">Blog</a></li>
+                <li><a href="https://github.com/LatentVerseTech/Versal">GitHub</a></li>
+                <li><a href="https://huggingface.co/LatentVerseTech">Hugging Face</a></li>
+                <li><a href="https://versal.latentversetech.com">Versal API</a></li>
+                <li><a href="https://github.com/LatentVerseTech/VersalScope">VersalScope</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+      </ol>
     </section>
 
     <section id="experience" aria-labelledby="experience-heading">
